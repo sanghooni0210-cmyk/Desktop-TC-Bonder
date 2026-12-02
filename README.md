@@ -15,7 +15,13 @@ HBM 등 첨단 반도체 패키징에 적용되는 열압착 접합(Thermocompre
 본 프로젝트는 AI 보조 설계, 3차원 CAD 모델링, 공학적 수치해석 및 가상 공정 시뮬레이션을 기반으로 수행하였다. 실제 장비 제작 및 물리적 성능 검증은 수행하지 않았다.
 
 ## 2. 주요 결과물 및 빠른 시작
+### 인터랙티브 HMI 웹 시연
 
+**[▶ Version 2 HMI 시뮬레이터 실행](https://sanghooni0210-cmyk.github.io/Desktop-TC-Bonder-HMI/)**
+
+별도의 프로그램 설치 및 GitHub 로그인 없이 웹 브라우저에서 실행할 수 있다.
+
+공정 조건 설정, 자동 로딩, 정밀 정렬, 온도·하중 제어, 가상 접합 품질 평가 및 Process Window 기능을 체험할 수 있다.
 - [인터랙티브 HMI HTML](hardware/Version_2_RevE/HMI/TC_Bonder_RevE_HMI.html): 파일 다운로드 후 Chrome 또는 Edge에서 실행
 - [최종 3D CAD STEP](hardware/Version_2_RevE/cad/TC_Bonder_RevE_full.step): STEP 지원 CAD 프로그램에서 확인
 - [최종 A3 컬러 설계 도면 (15페이지)](hardware/Version_2_RevE/drawings/TC_Bonder_V2_RevE_Drawing_Pack_A3_Final.pdf)
