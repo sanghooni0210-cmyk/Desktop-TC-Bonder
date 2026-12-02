@@ -1,0 +1,371 @@
+[
+  {
+    "material": "Invar 36",
+    "target_mesh_mm": 15,
+    "nodes": 4490,
+    "elements": 2854,
+    "volume_mm3": 5698900.0,
+    "frame_mass_kg": 45.876144999999994,
+    "top_force_N": 50.0,
+    "net_force_N": -3.552713678800501e-15,
+    "eccentric_couple_Nmm": 2600.0,
+    "cases": {
+      "coaxial": {
+        "max_displacement_um": 0.2650775153060284,
+        "max_element_center_von_mises_MPa": 0.09411715773335835,
+        "mount_relative_z_um": 0.2534069616962564,
+        "mount_tilt_urad": 5.2506494207849255e-09,
+        "tip_relative_xy_um": 3.744321336844939e-09,
+        "tip_relative_xyz_um": [
+          4.182085069641963e-14,
+          -3.744321336611387e-09,
+          0.2534069616962564
+        ],
+        "relative_residual": 6.515050509745384e-13,
+        "reaction_sum_N": [
+          -2.6366503822112825e-12,
+          1.9756051373485766e-12,
+          2.89055746433833e-11
+        ]
+      },
+      "eccentric_proxy": {
+        "max_displacement_um": 0.9981579549478341,
+        "max_element_center_von_mises_MPa": 0.11339530021356134,
+        "mount_relative_z_um": 0.25340696196925033,
+        "mount_tilt_urad": 5.750625626935917,
+        "tip_relative_xy_um": 0.6743848365961492,
+        "tip_relative_xyz_um": [
+          -2.782314293605275e-12,
+          0.6743848365961492,
+          0.25340696196925033
+        ],
+        "relative_residual": 1.4819839649976769e-12,
+        "reaction_sum_N": [
+          5.97267235262532e-11,
+          -9.899166117491353e-11,
+          5.6080399276226683e-11
+        ]
+      },
+      "thermal_sym": {
+        "max_displacement_um": 1.1955197422167312,
+        "max_element_center_von_mises_MPa": 0.04523763579638971,
+        "mount_relative_z_um": 1.0670084923998462,
+        "mount_tilt_urad": 5.956976311624947e-09,
+        "tip_relative_xy_um": 1.566703198736404e-09,
+        "tip_relative_xyz_um": [
+          2.011465665620141e-13,
+          1.566703185823958e-09,
+          1.0670084923998462
+        ],
+        "relative_residual": 5.6563856928183606e-15,
+        "reaction_sum_N": [
+          -1.0079280036537114e-11,
+          -1.5660629041873843e-11,
+          2.112254287765184e-10
+        ]
+      },
+      "thermal_4K": {
+        "max_displacement_um": 1.4574797410227283,
+        "max_element_center_von_mises_MPa": 0.052664171086615225,
+        "mount_relative_z_um": 1.0670084923998346,
+        "mount_tilt_urad": 2.8284013417729597,
+        "tip_relative_xy_um": 0.30887355054847115,
+        "tip_relative_xyz_um": [
+          0.30887355054847115,
+          1.5667241505275324e-09,
+          1.0670084923998346
+        ],
+        "relative_residual": 5.454731446829369e-15,
+        "reaction_sum_N": [
+          -5.45236746614245e-11,
+          1.0696042875796914e-11,
+          2.082096350528289e-10
+        ]
+      },
+      "thermal_0p5K": {
+        "max_displacement_um": 1.218969467755583,
+        "max_element_center_von_mises_MPa": 0.04615420446126237,
+        "mount_relative_z_um": 1.0670084923998515,
+        "mount_tilt_urad": 0.35355016772152514,
+        "tip_relative_xy_um": 0.0386091938188428,
+        "tip_relative_xyz_um": [
+          0.038609193818842764,
+          1.5666864321694482e-09,
+          1.0670084923998515
+        ],
+        "relative_residual": 5.623724181999418e-15,
+        "reaction_sum_N": [
+          -2.7500839455620214e-11,
+          -1.0162131244595462e-11,
+          2.140903296386342e-10
+        ]
+      }
+    }
+  },
+  {
+    "material": "Invar 36",
+    "target_mesh_mm": 9,
+    "nodes": 15488,
+    "elements": 11312,
+    "volume_mm3": 5695775.084175084,
+    "frame_mass_kg": 45.85098942760942,
+    "top_force_N": 50.00000000000001,
+    "net_force_N": 1.1546319456101628e-14,
+    "eccentric_couple_Nmm": 2600.0,
+    "cases": {
+      "coaxial": {
+        "max_displacement_um": 0.27007309728696166,
+        "max_element_center_von_mises_MPa": 0.1034774008622629,
+        "mount_relative_z_um": 0.2563404948628459,
+        "mount_tilt_urad": 2.094907866333226e-09,
+        "tip_relative_xy_um": 3.658873587080221e-09,
+        "tip_relative_xyz_um": [
+          1.5109563678964814e-13,
+          -3.6588735839604238e-09,
+          0.2563404948628459
+        ],
+        "relative_residual": 1.9085717162374302e-12,
+        "reaction_sum_N": [
+          -6.116389372314902e-12,
+          -8.752592892977498e-12,
+          6.737535942840604e-11
+        ]
+      },
+      "eccentric_proxy": {
+        "max_displacement_um": 1.0219734278063866,
+        "max_element_center_von_mises_MPa": 0.1306562339864658,
+        "mount_relative_z_um": 0.25634049497187705,
+        "mount_tilt_urad": 5.901198593184952,
+        "tip_relative_xy_um": 0.6932310882057587,
+        "tip_relative_xyz_um": [
+          -4.503901051119226e-12,
+          0.6932310882057587,
+          0.25634049497187705
+        ],
+        "relative_residual": 4.6050473009228756e-12,
+        "reaction_sum_N": [
+          1.0820601674978159e-10,
+          -6.308866857308328e-10,
+          1.1455947727446493e-10
+        ]
+      },
+      "thermal_sym": {
+        "max_displacement_um": 1.1954318233884709,
+        "max_element_center_von_mises_MPa": 0.0653060000990905,
+        "mount_relative_z_um": 1.0650644342151736,
+        "mount_tilt_urad": 3.2462703001794422e-09,
+        "tip_relative_xy_um": 8.013768151701741e-10,
+        "tip_relative_xyz_um": [
+          1.3347336072517795e-12,
+          8.013757036362464e-10,
+          1.0650644342151736
+        ],
+        "relative_residual": 1.5851316589288654e-14,
+        "reaction_sum_N": [
+          -2.2573809446322594e-12,
+          -7.572744565701074e-11,
+          2.2686481880097083e-10
+        ]
+      },
+      "thermal_4K": {
+        "max_displacement_um": 1.4572666372564154,
+        "max_element_center_von_mises_MPa": 0.07772675554146112,
+        "mount_relative_z_um": 1.0650644342152376,
+        "mount_tilt_urad": 2.831618633098724,
+        "tip_relative_xy_um": 0.30998654567046546,
+        "tip_relative_xyz_um": [
+          0.30998654567046546,
+          8.014839563293092e-10,
+          1.0650644342152376
+        ],
+        "relative_residual": 1.605381773218006e-14,
+        "reaction_sum_N": [
+          1.1523725123284163e-11,
+          -2.6744201557870966e-11,
+          2.4346906600720454e-10
+        ]
+      },
+      "thermal_0p5K": {
+        "max_displacement_um": 1.218888059860806,
+        "max_element_center_von_mises_MPa": 0.06685348974654129,
+        "mount_relative_z_um": 1.0650644342151845,
+        "mount_tilt_urad": 0.35395232913823166,
+        "tip_relative_xy_um": 0.038748318209800306,
+        "tip_relative_xyz_um": [
+          0.0387483182098003,
+          8.014025105598571e-10,
+          1.0650644342151845
+        ],
+        "relative_residual": 1.5917644079574294e-14,
+        "reaction_sum_N": [
+          1.3513884050189164e-11,
+          -6.65714671854446e-11,
+          2.233692990093834e-10
+        ]
+      }
+    },
+    "modal": {
+      "0": {
+        "Hz": [
+          165.36805136781868,
+          202.72521717505737,
+          354.9473160706641,
+          852.8060433999855
+        ],
+        "relative_eigen_residuals": [
+          3.844451098262967e-10,
+          1.9765911467677641e-10,
+          1.003833011157287e-10,
+          3.938724328427864e-11
+        ]
+      },
+      "4": {
+        "Hz": [
+          142.34932945452672,
+          180.86662444058717,
+          351.7711431647431,
+          687.4059671341066
+        ],
+        "relative_eigen_residuals": [
+          2.0386891702389658e-10,
+          1.4446470129698364e-10,
+          8.599811264580977e-11,
+          1.4397456742926902e-11
+        ]
+      }
+    }
+  },
+  {
+    "material": "Al 6061-T6",
+    "target_mesh_mm": 9,
+    "nodes": 15488,
+    "elements": 11312,
+    "volume_mm3": 5695775.084175084,
+    "frame_mass_kg": 15.378592727272729,
+    "top_force_N": 50.00000000000001,
+    "net_force_N": 1.1546319456101628e-14,
+    "eccentric_couple_Nmm": 2600.0,
+    "cases": {
+      "coaxial": {
+        "max_displacement_um": 0.551400710881991,
+        "max_element_center_von_mises_MPa": 0.10304985162732302,
+        "mount_relative_z_um": 0.5213703769647975,
+        "mount_tilt_urad": 7.824924991167546e-09,
+        "tip_relative_xy_um": 1.3888254029384602e-08,
+        "tip_relative_xyz_um": [
+          -5.911571319307391e-14,
+          -1.3888254029258788e-08,
+          0.5213703769647975
+        ],
+        "relative_residual": 1.936210012801092e-12,
+        "reaction_sum_N": [
+          6.151274392060318e-12,
+          4.941324930338772e-12,
+          1.3289320598824927e-11
+        ]
+      },
+      "eccentric_proxy": {
+        "max_displacement_um": 2.090155020437758,
+        "max_element_center_von_mises_MPa": 0.1286178565596485,
+        "mount_relative_z_um": 0.5213703773710234,
+        "mount_tilt_urad": 12.112411466351583,
+        "tip_relative_xy_um": 1.4334562014649277,
+        "tip_relative_xyz_um": [
+          3.099329829750754e-13,
+          1.4334562014649277,
+          0.5213703773710234
+        ],
+        "relative_residual": 4.791304408813449e-12,
+        "reaction_sum_N": [
+          -1.8231258218587634e-11,
+          5.014777215513644e-10,
+          8.567024325188688e-11
+        ]
+      },
+      "thermal_sym": {
+        "max_displacement_um": 23.511222768112567,
+        "max_element_center_von_mises_MPa": 0.6206966273626825,
+        "mount_relative_z_um": 20.960919062944054,
+        "mount_tilt_urad": 1.1122782041077894e-07,
+        "tip_relative_xy_um": 2.6383930798595564e-08,
+        "tip_relative_xyz_um": [
+          -3.047383529806143e-11,
+          2.6383913199721563e-08,
+          20.960919062944054
+        ],
+        "relative_residual": 1.3892855418449172e-14,
+        "reaction_sum_N": [
+          -5.595282971757737e-11,
+          2.51741945323479e-10,
+          -8.24039471641197e-10
+        ]
+      },
+      "thermal_4K": {
+        "max_displacement_um": 28.665099801229395,
+        "max_element_center_von_mises_MPa": 0.740418835154968,
+        "mount_relative_z_um": 20.960919062944168,
+        "mount_tilt_urad": 55.69520412009803,
+        "tip_relative_xy_um": 6.111772703696094,
+        "tip_relative_xyz_um": [
+          6.111772703696094,
+          2.638459390505763e-08,
+          20.960919062944168
+        ],
+        "relative_residual": 1.4009873289024394e-14,
+        "reaction_sum_N": [
+          1.0961411577134657e-09,
+          2.235251649030344e-10,
+          -1.1033408084740182e-09
+        ]
+      },
+      "thermal_0p5K": {
+        "max_displacement_um": 23.97343278078453,
+        "max_element_center_von_mises_MPa": 0.63561148950357,
+        "mount_relative_z_um": 20.960919062944228,
+        "mount_tilt_urad": 6.961900514989796,
+        "tip_relative_xy_um": 0.763971587932296,
+        "tip_relative_xyz_um": [
+          0.7639715879322955,
+          2.638429219229275e-08,
+          20.960919062944228
+        ],
+        "relative_residual": 1.375348941458343e-14,
+        "reaction_sum_N": [
+          1.0154279955938705e-10,
+          2.5369471773990446e-10,
+          -1.1197426228425067e-09
+        ]
+      }
+    },
+    "modal": {
+      "0": {
+        "Hz": [
+          200.21770394585323,
+          245.90817520342821,
+          426.81408887985054,
+          1031.4012743431379
+        ],
+        "relative_eigen_residuals": [
+          3.830584820989884e-10,
+          2.472684739000538e-10,
+          1.896119634775425e-10,
+          9.768738278142031e-11
+        ]
+      },
+      "4": {
+        "Hz": [
+          139.920230241729,
+          185.07981062989336,
+          415.65416048548434,
+          630.352017573514
+        ],
+        "relative_eigen_residuals": [
+          1.2067455404856149e-10,
+          6.830244920268881e-11,
+          4.578441948373037e-11,
+          2.9938755606010405e-11
+        ]
+      }
+    }
+  }
+]
