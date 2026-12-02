@@ -1,0 +1,79 @@
+{
+  "DXF": [
+    {
+      "file": "TCB-C-01.dxf",
+      "entities": 924,
+      "units": 4,
+      "audit_errors": 0,
+      "audit_fixes": 0
+    },
+    {
+      "file": "TCB-C-02.dxf",
+      "entities": 141,
+      "units": 4,
+      "audit_errors": 0,
+      "audit_fixes": 0
+    },
+    {
+      "file": "TCB-C-03.dxf",
+      "entities": 594,
+      "units": 4,
+      "audit_errors": 0,
+      "audit_fixes": 0
+    },
+    {
+      "file": "TCB-C-04.dxf",
+      "entities": 276,
+      "units": 4,
+      "audit_errors": 0,
+      "audit_fixes": 0
+    },
+    {
+      "file": "TCB-C-05.dxf",
+      "entities": 247,
+      "units": 4,
+      "audit_errors": 0,
+      "audit_fixes": 0
+    },
+    {
+      "file": "TCB-C-06.dxf",
+      "entities": 135,
+      "units": 4,
+      "audit_errors": 0,
+      "audit_fixes": 0
+    },
+    {
+      "file": "TCB-C-07.dxf",
+      "entities": 207,
+      "units": 4,
+      "audit_errors": 0,
+      "audit_fixes": 0
+    },
+    {
+      "file": "TCB-C-08.dxf",
+      "entities": 77,
+      "units": 4,
+      "audit_errors": 0,
+      "audit_fixes": 0
+    },
+    {
+      "file": "TCB-C-09.dxf",
+      "entities": 209,
+      "units": 4,
+      "audit_errors": 0,
+      "audit_fixes": 0
+    },
+    {
+      "file": "TCB-C-10.dxf",
+      "entities": 185,
+      "units": 4,
+      "audit_errors": 0,
+      "audit_fixes": 0
+    }
+  ],
+  "pdf_pages": 10,
+  "pdf_page_size_mm": [
+    420,
+    297
+  ]
+}

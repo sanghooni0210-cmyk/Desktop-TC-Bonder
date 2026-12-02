@@ -1,0 +1,21 @@
+{
+  "units": "mm",
+  "solid_count": 88,
+  "all_solids_valid": true,
+  "envelope_mm": [
+    560.0,
+    540.0,
+    578.0
+  ],
+  "bond_center_mm": [
+    280,
+    337
+  ],
+  "tool_home_z_mm": 253,
+  "die_home_bottom_z_mm": 252,
+  "substrate_top_z_mm": 195,
+  "nominal_bond_stroke_mm": 57,
+  "vision_park_x_mm": 140,
+  "vision_align_x_mm": 280,
+  "vision_travel_mm": 140
+}

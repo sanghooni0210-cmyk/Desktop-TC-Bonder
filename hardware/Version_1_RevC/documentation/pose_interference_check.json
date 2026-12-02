@@ -1,0 +1,230 @@
+{
+  "threshold_mm3": 0.0001,
+  "method": "pairwise B-rep boolean intersections after AABB filtering; home, alignment and bonding poses plus 5 mm motion sampling. No tolerances, cables, deformation, moving XY/theta, or continuous path validation.",
+  "overlaps": {
+    "home": [],
+    "align": [],
+    "bond": []
+  },
+  "sampled_motion": [
+    {
+      "axis": "vision",
+      "displacement_mm": 0,
+      "overlaps": []
+    },
+    {
+      "axis": "vision",
+      "displacement_mm": 5,
+      "overlaps": []
+    },
+    {
+      "axis": "vision",
+      "displacement_mm": 10,
+      "overlaps": []
+    },
+    {
+      "axis": "vision",
+      "displacement_mm": 15,
+      "overlaps": []
+    },
+    {
+      "axis": "vision",
+      "displacement_mm": 20,
+      "overlaps": []
+    },
+    {
+      "axis": "vision",
+      "displacement_mm": 25,
+      "overlaps": []
+    },
+    {
+      "axis": "vision",
+      "displacement_mm": 30,
+      "overlaps": []
+    },
+    {
+      "axis": "vision",
+      "displacement_mm": 35,
+      "overlaps": []
+    },
+    {
+      "axis": "vision",
+      "displacement_mm": 40,
+      "overlaps": []
+    },
+    {
+      "axis": "vision",
+      "displacement_mm": 45,
+      "overlaps": []
+    },
+    {
+      "axis": "vision",
+      "displacement_mm": 50,
+      "overlaps": []
+    },
+    {
+      "axis": "vision",
+      "displacement_mm": 55,
+      "overlaps": []
+    },
+    {
+      "axis": "vision",
+      "displacement_mm": 60,
+      "overlaps": []
+    },
+    {
+      "axis": "vision",
+      "displacement_mm": 65,
+      "overlaps": []
+    },
+    {
+      "axis": "vision",
+      "displacement_mm": 70,
+      "overlaps": []
+    },
+    {
+      "axis": "vision",
+      "displacement_mm": 75,
+      "overlaps": []
+    },
+    {
+      "axis": "vision",
+      "displacement_mm": 80,
+      "overlaps": []
+    },
+    {
+      "axis": "vision",
+      "displacement_mm": 85,
+      "overlaps": []
+    },
+    {
+      "axis": "vision",
+      "displacement_mm": 90,
+      "overlaps": []
+    },
+    {
+      "axis": "vision",
+      "displacement_mm": 95,
+      "overlaps": []
+    },
+    {
+      "axis": "vision",
+      "displacement_mm": 100,
+      "overlaps": []
+    },
+    {
+      "axis": "vision",
+      "displacement_mm": 105,
+      "overlaps": []
+    },
+    {
+      "axis": "vision",
+      "displacement_mm": 110,
+      "overlaps": []
+    },
+    {
+      "axis": "vision",
+      "displacement_mm": 115,
+      "overlaps": []
+    },
+    {
+      "axis": "vision",
+      "displacement_mm": 120,
+      "overlaps": []
+    },
+    {
+      "axis": "vision",
+      "displacement_mm": 125,
+      "overlaps": []
+    },
+    {
+      "axis": "vision",
+      "displacement_mm": 130,
+      "overlaps": []
+    },
+    {
+      "axis": "vision",
+      "displacement_mm": 135,
+      "overlaps": []
+    },
+    {
+      "axis": "vision",
+      "displacement_mm": 140,
+      "overlaps": []
+    },
+    {
+      "axis": "Z",
+      "displacement_mm": 0,
+      "overlaps": []
+    },
+    {
+      "axis": "Z",
+      "displacement_mm": 5,
+      "overlaps": []
+    },
+    {
+      "axis": "Z",
+      "displacement_mm": 10,
+      "overlaps": []
+    },
+    {
+      "axis": "Z",
+      "displacement_mm": 15,
+      "overlaps": []
+    },
+    {
+      "axis": "Z",
+      "displacement_mm": 20,
+      "overlaps": []
+    },
+    {
+      "axis": "Z",
+      "displacement_mm": 25,
+      "overlaps": []
+    },
+    {
+      "axis": "Z",
+      "displacement_mm": 30,
+      "overlaps": []
+    },
+    {
+      "axis": "Z",
+      "displacement_mm": 35,
+      "overlaps": []
+    },
+    {
+      "axis": "Z",
+      "displacement_mm": 40,
+      "overlaps": []
+    },
+    {
+      "axis": "Z",
+      "displacement_mm": 45,
+      "overlaps": []
+    },
+    {
+      "axis": "Z",
+      "displacement_mm": 50,
+      "overlaps": []
+    },
+    {
+      "axis": "Z",
+      "displacement_mm": 55,
+      "overlaps": []
+    },
+    {
+      "axis": "Z",
+      "displacement_mm": 57,
+      "overlaps": []
+    }
+  ],
+  "STEP_import": {
+    "solid_count": 88,
+    "all_valid": true,
+    "bounding_box_mm": [
+      560.0,
+      540.0,
+      578.0
+    ]
+  }
+}

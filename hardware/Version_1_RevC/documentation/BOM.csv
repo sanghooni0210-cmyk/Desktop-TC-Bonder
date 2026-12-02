@@ -1,0 +1,89 @@
+﻿Part ID,Group,Material,Description,Qty,Basis,Bounding box X mm,Y mm,Z mm
+E01_Foot_1,Enclosure,Elastomer/steel,36 dia x 15 foot,1,S,36.0,36.0,15.0
+E01_Foot_2,Enclosure,Elastomer/steel,36 dia x 15 foot,1,S,36.0,36.0,15.0
+E01_Foot_3,Enclosure,Elastomer/steel,36 dia x 15 foot,1,S,36.0,36.0,15.0
+E01_Foot_4,Enclosure,Elastomer/steel,36 dia x 15 foot,1,S,36.0,36.0,15.0
+E02_Base_tray,Enclosure,Al sheet envelope,560 x 532 x 75 base; equipment bay placeholder,1,S,560.0,532.0,75.0
+E03_Post_1,Enclosure,Al extrusion envelope,40 x 40 x 446 upright,1,S,40.0,40.0,446.0
+E03_Post_2,Enclosure,Al extrusion envelope,40 x 40 x 446 upright,1,S,40.0,40.0,446.0
+E03_Post_3,Enclosure,Al extrusion envelope,40 x 40 x 446 upright,1,S,40.0,40.0,446.0
+E03_Post_4,Enclosure,Al extrusion envelope,40 x 40 x 446 upright,1,S,40.0,40.0,446.0
+E04_X_lower_front,Enclosure,Al extrusion envelope,480 x 40 x 30 cross member,1,S,480.0,40.0,30.0
+E04_X_lower_rear,Enclosure,Al extrusion envelope,480 x 40 x 30 cross member,1,S,480.0,40.0,30.0
+E05_Y_lower_left,Enclosure,Al extrusion envelope,40 x 460 x 30 side member,1,S,40.0,460.0,30.0
+E05_Y_lower_right,Enclosure,Al extrusion envelope,40 x 460 x 30 side member,1,S,40.0,460.0,30.0
+E04_X_upper_front,Enclosure,Al extrusion envelope,480 x 40 x 30 cross member,1,S,480.0,40.0,30.0
+E04_X_upper_rear,Enclosure,Al extrusion envelope,480 x 40 x 30 cross member,1,S,480.0,40.0,30.0
+E05_Y_upper_left,Enclosure,Al extrusion envelope,40 x 460 x 30 side member,1,S,40.0,460.0,30.0
+E05_Y_upper_right,Enclosure,Al extrusion envelope,40 x 460 x 30 side member,1,S,40.0,460.0,30.0
+E06_Guard_left,Guard,Clear guard panel,5 mm panel envelope; thermal/impact rating TBD,1,P,5.0,460.0,416.0
+E06_Guard_right,Guard,Clear guard panel,5 mm panel envelope; thermal/impact rating TBD,1,P,5.0,460.0,416.0
+E06_Guard_rear,Guard,Clear guard panel,5 mm panel envelope; thermal/impact rating TBD,1,P,480.0,5.0,416.0
+E06_Guard_roof,Guard,Clear guard panel,5 mm panel envelope; thermal/impact rating TBD,1,P,480.0,460.0,5.0
+E06_Guard_door,Guard,Clear guard panel,5 mm panel envelope; thermal/impact rating TBD,1,P,480.0,5.0,416.0
+E07_Hinge_1,Enclosure,Steel,Hinge envelope,1,P,16.0,4.0,35.0
+E07_Hinge_2,Enclosure,Steel,Hinge envelope,1,P,16.0,4.0,35.0
+E08_Door_handle,Enclosure,Steel,Recessed pull envelope,1,P,15.0,4.0,80.0
+E09_Door_sensor,Enclosure,COTS,Interlock switch envelope,1,P,16.0,16.0,30.0
+E10_HMI,Enclosure,COTS,200 x 45 HMI face envelope,1,S,200.0,6.0,45.0
+E11_Estop,Enclosure,COTS,Emergency stop envelope,1,P,24.0,8.0,24.0
+E12_Signal_lamp,Enclosure,COTS,Signal lamp; top Z578,1,S,24.0,24.0,12.0
+F01_Invar_base,Frame,Invar 36,430 x 330 x 16; 4 clearance bores dia 8.5 at 390 x 290,1,S/P,430.0,330.0,16.0
+F02_Isolation_pad_1,Frame,Steel/isolator,36 x 36 x 18 support envelope,1,P,36.0,36.0,18.0
+F02_Isolation_pad_2,Frame,Steel/isolator,36 x 36 x 18 support envelope,1,P,36.0,36.0,18.0
+F02_Isolation_pad_3,Frame,Steel/isolator,36 x 36 x 18 support envelope,1,P,36.0,36.0,18.0
+F02_Isolation_pad_4,Frame,Steel/isolator,36 x 36 x 18 support envelope,1,P,36.0,36.0,18.0
+F03_Column_L,Frame,Invar 36,40 x 46 x 308; mounting interfaces TBD,1,S,40.0,46.0,308.0
+F03_Column_R,Frame,Invar 36,40 x 46 x 308; mounting interfaces TBD,1,S,40.0,46.0,308.0
+F04_Gantry,Frame,Invar 36,420 x 46 x 70; two guide bores,1,S/P,420.0,46.0,70.0
+F05_Rear_brace,Frame,Invar 36,420 x 22 x 25 rear stiffener; raised to clear nut travel,1,P,420.0,22.0,25.0
+F06_Drive_mount,Frame,Invar 36,60 x 58 x 70 rear drive mount; dia28 bore,1,P,60.0,58.0,70.0
+Z01_Servo,Z drive,COTS,0.2 N m brake servo; 56 x 50 x 43 envelope,1,R/P,56.0,50.0,43.0
+Z02_Coupling,Z drive,COTS,22 dia x 24 coupling envelope,1,P,22.0,22.0,24.0
+Z03_Bearing,Z drive,COTS,27 dia x 20 fixed bearing envelope,1,P,27.0,27.0,20.0
+Z04_Screw,Z drive,Steel,"12 dia x 228 nominal screw, 2 mm lead; thread simplified",1,R/P,12.0,12.0,228.0
+Z05_Guide_L,Z drive,Steel,12 dia guide envelope; 104 mm center spacing,1,R/P,12.0,12.0,203.0
+Z06_Bushing_L,Z moving,COTS,25 dia x 20 guide bearing envelope,1,P,25.0,25.0,20.0
+Z05_Guide_R,Z drive,Steel,12 dia guide envelope; 104 mm center spacing,1,R/P,12.0,12.0,203.0
+Z06_Bushing_R,Z moving,COTS,25 dia x 20 guide bearing envelope,1,P,25.0,25.0,20.0
+Z07_Carriage,Z moving,Steel,146 x 64 x 15; guide clearance holes,1,S/P,146.0,64.0,15.0
+Z07B_Nut_arm,Z moving,Steel,44 x 38 x 15 rear nut arm; 52 mm drive offset,1,P,44.0,38.0,15.0
+Z08_Ball_nut,Z moving,COTS,28 dia x 25 nut envelope,1,P,28.0,28.0,25.0
+Z09_Lower_guide_support_L,Z drive,Steel,28 x 60 x 16 support; rear bracket interface,1,P,28.0,60.0,16.0
+Z10_Rear_support_L,Z drive,Steel,28 x 14 x 145 bracket to rear brace,1,P,28.0,14.0,145.0
+Z09_Lower_guide_support_R,Z drive,Steel,28 x 60 x 16 support; rear bracket interface,1,P,28.0,60.0,16.0
+Z10_Rear_support_R,Z drive,Steel,28 x 14 x 145 bracket to rear brace,1,P,28.0,14.0,145.0
+H01_Load_cell,Head,COTS,42 dia x 16; range 0-100 N,1,R,42.0,42.0,16.0
+H02_Cold_plate,Head,Al 6061,67 x 67 x 12; 2 x dia5 parallel coolant passages; 4 x dia3.4,1,R/P,67.0,67.0,12.0
+H03_Port_1_front,Head,COTS,Coolant fitting envelope; external manifold TBD,1,P,9.0,12.0,9.0
+H03_Port_1_rear,Head,COTS,Coolant fitting envelope; external manifold TBD,1,P,9.0,12.0,9.0
+H03_Port_2_front,Head,COTS,Coolant fitting envelope; external manifold TBD,1,P,9.0,12.0,9.0
+H03_Port_2_rear,Head,COTS,Coolant fitting envelope; external manifold TBD,1,P,9.0,12.0,9.0
+H04_MACOR_1,Head,MACOR,8 dia x 20 standoff; 3.4 clearance,1,R/P,8.0,8.0,20.0
+H04_MACOR_2,Head,MACOR,8 dia x 20 standoff; 3.4 clearance,1,R/P,8.0,8.0,20.0
+H04_MACOR_3,Head,MACOR,8 dia x 20 standoff; 3.4 clearance,1,R/P,8.0,8.0,20.0
+H04_MACOR_4,Head,MACOR,8 dia x 20 standoff; 3.4 clearance,1,R/P,8.0,8.0,20.0
+H05_Cu_heater,Head,Cu C110,50 x 50 x 20; 4 x dia6.1 thru Y at 12 pitch; TC bore dia2 x20,1,R/P,50.0,50.0,20.0
+H06_Cartridge_1,Head,COTS,6 dia x 50 envelope; 200 W candidate; supplier fit TBD,1,R/P,6.0,50.0,6.0
+H06_Cartridge_2,Head,COTS,6 dia x 50 envelope; 200 W candidate; supplier fit TBD,1,R/P,6.0,50.0,6.0
+H06_Cartridge_3,Head,COTS,6 dia x 50 envelope; 200 W candidate; supplier fit TBD,1,R/P,6.0,50.0,6.0
+H06_Cartridge_4,Head,COTS,6 dia x 50 envelope; 200 W candidate; supplier fit TBD,1,R/P,6.0,50.0,6.0
+H07_TC_probe,Head,COTS,1.6 dia thermocouple envelope,1,P,1.6,26.0,1.6
+H08_Bond_tool,Head,Tool steel/ceramic TBD,"24 x 24 x 9, two clearance bores; retention design TBD",1,R/P,24.0,24.0,9.0
+H09_Die,Workpiece,Silicon dummy,"10 x 10 x 1 sample, assumed held under tool",1,P,10.0,10.0,1.0
+S01_Riser,Stage,Invar/steel,180 x 165 x 19 spacer,1,P,180.0,165.0,19.0
+S02_X_stage,Stage,COTS,180 x 165 x 16 envelope; 4 x dia5.5 tentative mounting,1,R/P,180.0,165.0,16.0
+S03_Y_stage,Stage,COTS,168 x 154 x 16 envelope,1,R/S,168.0,154.0,16.0
+S04_Theta_stage,Stage,COTS,126 dia x 10 envelope,1,R/S,126.0,126.0,10.0
+S05_Chuck,Stage,Al/ceramic TBD,78 x 78 x 8 chuck envelope,1,R/S,78.0,78.0,8.0
+S06_Substrate,Workpiece,Dummy substrate,38 x 38 x 2 sample,1,S/P,38.0,38.0,2.0
+V01_Rail,Vision fixed,Steel,240 x 20 x 12 rail envelope; 140 mm stroke,1,P,240.0,20.0,12.0
+V03_Left_pedestal,Vision fixed,Steel,24 x 28 x 71 pedestal,1,P,24.0,28.0,71.0
+V04_Front_support,Vision fixed,Steel,240 x 20 x 12 cantilever beam,1,P,240.0,20.0,12.0
+V05_Slider,Vision moving,COTS,"38 x 20 x 10 slider; park X140, align X280",1,P,38.0,20.0,10.0
+V06_Cantilever,Vision moving,Steel,38 x 12 x 10 camera arm,1,P,38.0,12.0,10.0
+V07_Dual_camera,Vision moving,COTS,"44 x 40 x 34 optical envelope, top/bottom optical ports",1,S/P,44.0,40.0,34.0
+V08_Lens_lower,Vision moving,COTS,18 dia optical port; optical design TBD,1,P,18.0,18.0,3.0
+V08_Lens_upper,Vision moving,COTS,18 dia optical port; optical design TBD,1,P,18.0,18.0,3.0
+Z11_Upper_limit,Z drive,COTS,Upper limit sensor envelope,1,P,14.0,18.0,18.0
+Z12_Lower_limit,Z drive,COTS,Lower limit sensor envelope,1,P,14.0,18.0,18.0
