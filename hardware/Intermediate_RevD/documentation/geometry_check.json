@@ -1,0 +1,51 @@
+{
+  "units": "mm",
+  "solids": 86,
+  "valid": true,
+  "bbox_mm": [
+    500.0,
+    450.0,
+    550.0
+  ],
+  "step_import_solids": 86,
+  "step_import_bbox_mm": [
+    500.0,
+    450.0,
+    550.0
+  ],
+  "bond_center_mm": [
+    250,
+    260
+  ],
+  "die_home_bottom_z": 271,
+  "substrate_top_z": 191,
+  "z_stroke": 80,
+  "vision_travel": 105,
+  "positive_volume_overlaps_mm3": {
+    "home": [],
+    "alignment": [],
+    "bonding": [],
+    "vision_0": [],
+    "vision_15": [],
+    "vision_30": [],
+    "vision_45": [],
+    "vision_60": [],
+    "vision_75": [],
+    "vision_90": [],
+    "vision_105": [],
+    "z_0": [],
+    "z_10": [],
+    "z_20": [],
+    "z_30": [],
+    "z_40": [],
+    "z_50": [],
+    "z_60": [],
+    "z_70": [],
+    "z_80": [],
+    "stage_-25_-25_-5": [],
+    "stage_-25_25_5": [],
+    "stage_25_-25_5": [],
+    "stage_25_25_-5": []
+  },
+  "scope": "Rigid nominal envelopes, discrete poses only; does not verify tolerances, flex services or physical performance."
+}
