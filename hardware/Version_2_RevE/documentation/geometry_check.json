@@ -1,0 +1,25 @@
+{
+  "units": "mm",
+  "core_solids": 86,
+  "loader_solids": 20,
+  "total_solids": 106,
+  "bom_types": 83,
+  "valid_individual_solids": true,
+  "step_roundtrip_solids": 106,
+  "bbox_mm": [
+    500.0,
+    600.0,
+    550.0
+  ],
+  "roundtrip_bbox_mm": [
+    500.0,
+    600.0,
+    550.0
+  ],
+  "loader_nominal_travel_mm": {
+    "X_working": 260,
+    "Y": 290,
+    "Z_working": 172
+  },
+  "scope": "B-rep validity, count and bounding box only. No collision, precision, timing or new interlock validation."
+}
