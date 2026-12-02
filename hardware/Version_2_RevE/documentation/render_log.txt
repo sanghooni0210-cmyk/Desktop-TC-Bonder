@@ -1,0 +1,9 @@
+2026-12-02 13:24:04.859 (   4.009s) [    7F31DCD8D780]vtkXOpenGLRenderWindow.:1460  WARN| bad X server connection. DISPLAY=:0
+01_full_assembly.png
+02_internal_assembly.png
+03_overall_exploded.png
+12_loader_module.png
+13_loader_exploded.png
+14_substrate_loading.png
+15_die_handoff.png
+16_loaded_assembly.png

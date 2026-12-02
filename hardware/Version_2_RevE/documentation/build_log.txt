@@ -1,0 +1,11 @@
+TC_Bonder_RevE_full
+TC_Bonder_RevE_loaded
+TC_Bonder_RevE_internal
+TC_Bonder_RevE_substrate_loading
+TC_Bonder_RevE_die_handoff
+TC_Bonder_RevE_alignment
+TC_Bonder_RevE_bonding
+TC_Bonder_RevE_exploded
+L_module
+L_exploded
+{'units': 'mm', 'core_solids': 86, 'loader_solids': 20, 'total_solids': 106, 'bom_types': 83, 'valid_individual_solids': True, 'step_roundtrip_solids': 106, 'bbox_mm': [500.0, 600.0, 550.0], 'roundtrip_bbox_mm': [500.0, 600.0, 550.0], 'loader_nominal_travel_mm': {'X_working': 260, 'Y': 290, 'Z_working': 172}, 'scope': 'B-rep validity, count and bounding box only. No collision, precision, timing or new interlock validation.'}
