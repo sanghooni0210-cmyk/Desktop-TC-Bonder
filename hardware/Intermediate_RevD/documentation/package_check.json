@@ -1,0 +1,41 @@
+{
+  "pdf_pages": 12,
+  "page_size_mm": [
+    420.0,
+    297.0
+  ],
+  "dxf_count": 24,
+  "dxf_audit_errors": {
+    "F01_Detail.dxf": 0,
+    "F03_Detail.dxf": 0,
+    "H08_Detail.dxf": 0,
+    "TCB-D-05_Z_module.dxf": 0,
+    "TCB-D-08_V_exploded_NTS.dxf": 0,
+    "TCB-D-03_E_module.dxf": 0,
+    "TCB-D-06_H_exploded_NTS.dxf": 0,
+    "H05_Detail.dxf": 0,
+    "H04_Detail.dxf": 0,
+    "TCB-D-07_S_exploded_NTS.dxf": 0,
+    "Z05_Detail.dxf": 0,
+    "TCB-D-02_Exploded_NTS.dxf": 0,
+    "TCB-D-04_F_exploded_NTS.dxf": 0,
+    "TCB-D-12_Service_bay.dxf": 0,
+    "S08_Detail.dxf": 0,
+    "S05_Detail.dxf": 0,
+    "TCB-D-03_E_exploded_NTS.dxf": 0,
+    "H02_Detail.dxf": 0,
+    "TCB-D-04_F_module.dxf": 0,
+    "TCB-D-06_H_module.dxf": 0,
+    "TCB-D-08_V_module.dxf": 0,
+    "TCB-D-05_Z_exploded_NTS.dxf": 0,
+    "TCB-D-07_S_module.dxf": 0,
+    "TCB-D-01_GA.dxf": 0
+  },
+  "step_count": 28,
+  "glb_count": 3,
+  "render_count": 11,
+  "bom_line_items": 64,
+  "bom_total_quantity": 86,
+  "rigid_discrete_pose_checks": 24,
+  "poses_with_overlap": 0
+}

@@ -1,0 +1,105 @@
+{
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "cadquery": "2.8.0",
+  "model_solids": 86,
+  "model_valid": true,
+  "step_solids": 86,
+  "step_valid": true,
+  "step_bbox_mm": [
+    500.0,
+    450.0,
+    550.0
+  ],
+  "pose_count": 24,
+  "positive_volume_overlaps_mm3": {
+    "home": [],
+    "alignment": [],
+    "bonding": [],
+    "vision_0": [],
+    "vision_15": [],
+    "vision_30": [],
+    "vision_45": [],
+    "vision_60": [],
+    "vision_75": [],
+    "vision_90": [],
+    "vision_105": [],
+    "z_0": [],
+    "z_10": [],
+    "z_20": [],
+    "z_30": [],
+    "z_40": [],
+    "z_50": [],
+    "z_60": [],
+    "z_70": [],
+    "z_80": [],
+    "stage_-25_-25_-5": [],
+    "stage_-25_25_5": [],
+    "stage_25_-25_5": [],
+    "stage_25_25_-5": []
+  },
+  "dxf_audit_errors": {
+    "F01_Detail.dxf": 0,
+    "F03_Detail.dxf": 0,
+    "H02_Detail.dxf": 0,
+    "H04_Detail.dxf": 0,
+    "H05_Detail.dxf": 0,
+    "H08_Detail.dxf": 0,
+    "S05_Detail.dxf": 0,
+    "S08_Detail.dxf": 0,
+    "TCB-D-01_GA.dxf": 0,
+    "TCB-D-02_Exploded_NTS.dxf": 0,
+    "TCB-D-03_E_exploded_NTS.dxf": 0,
+    "TCB-D-03_E_module.dxf": 0,
+    "TCB-D-04_F_exploded_NTS.dxf": 0,
+    "TCB-D-04_F_module.dxf": 0,
+    "TCB-D-05_Z_exploded_NTS.dxf": 0,
+    "TCB-D-05_Z_module.dxf": 0,
+    "TCB-D-06_H_exploded_NTS.dxf": 0,
+    "TCB-D-06_H_module.dxf": 0,
+    "TCB-D-07_S_exploded_NTS.dxf": 0,
+    "TCB-D-07_S_module.dxf": 0,
+    "TCB-D-08_V_exploded_NTS.dxf": 0,
+    "TCB-D-08_V_module.dxf": 0,
+    "TCB-D-12_Service_bay.dxf": 0,
+    "Z05_Detail.dxf": 0
+  },
+  "reconstructed_regression_tests": [
+    {
+      "case": "hinge / E13_0",
+      "pose": "home",
+      "before_mm3": 1200.0,
+      "after_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "case": "hinge / E13_1",
+      "pose": "home",
+      "before_mm3": 1200.0,
+      "after_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "case": "lower limit sensor / crosshead",
+      "pose": "Z=80 mm",
+      "before_mm3": 720.0,
+      "after_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "case": "left guide / V06",
+      "pose": "vision travel=45 mm",
+      "before_mm3": 603.185789,
+      "after_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "case": "left guide / V07_1",
+      "pose": "vision travel=45 mm",
+      "before_mm3": 603.185789,
+      "after_mm3": 0.0,
+      "pass": true
+    }
+  ],
+  "scope": "Nominal discrete rigid poses. Reconstructed old features, not archived history. No thermal, mechanical, electrical or physical qualification.",
+  "overall_pass": true
+}

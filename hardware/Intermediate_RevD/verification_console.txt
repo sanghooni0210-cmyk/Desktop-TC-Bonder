@@ -1,0 +1,32 @@
+home                     PASS []
+alignment                PASS []
+bonding                  PASS []
+vision_0                 PASS []
+vision_15                PASS []
+vision_30                PASS []
+vision_45                PASS []
+vision_60                PASS []
+vision_75                PASS []
+vision_90                PASS []
+vision_105               PASS []
+z_0                      PASS []
+z_10                     PASS []
+z_20                     PASS []
+z_30                     PASS []
+z_40                     PASS []
+z_50                     PASS []
+z_60                     PASS []
+z_70                     PASS []
+z_80                     PASS []
+stage_-25_-25_-5         PASS []
+stage_-25_25_5           PASS []
+stage_25_-25_5           PASS []
+stage_25_25_-5           PASS []
+hinge / E13_0: 1200.0000 -> 0.0000 mm^3; PASS
+hinge / E13_1: 1200.0000 -> 0.0000 mm^3; PASS
+lower limit sensor / crosshead: 720.0000 -> 0.0000 mm^3; PASS
+left guide / V06: 603.1858 -> 0.0000 mm^3; PASS
+left guide / V07_1: 603.1858 -> 0.0000 mm^3; PASS
+STEP: 86 solids, [500.0, 450.0, 550.0] mm; DXF: 24 files; poses: 24
+OVERALL: PASS 
+Report: /mnt/data/_verify_run/TC_Bonder_RevD/documentation/verification_replay.json

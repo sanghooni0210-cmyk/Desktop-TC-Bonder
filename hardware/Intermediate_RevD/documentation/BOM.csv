@@ -1,0 +1,65 @@
+﻿ID,Module,Part,Quantity,Material,Nominal specification (mm),Basis (R retained/P proposed)
+E01,Safety enclosure,Leveling foot,4,Rubber/steel,D32 x 12,P
+E02,Safety enclosure,Bay floor,1,Al 6061,500 x 450 x 4,P
+E03,Safety enclosure,Bay side panel,2,Al sheet,4 x 450 x 60,P
+E04,Safety enclosure,Bay end panel,2,Al sheet,492 x 4 x 60,P
+E05,Safety enclosure,Bay top deck,1,Al 6061,500 x 450 x 4,P
+E06,Safety enclosure,Enclosure upright,4,Al profile,30 x 30 x 440 envelope,P
+E07,Safety enclosure,Roof crossbar X,2,Al profile,500 x 30 x 20 envelope,P
+E08,Safety enclosure,Roof crossbar Y,2,Al profile,30 x 390 x 20 envelope,P
+E09,Safety enclosure,Side guard,2,Clear guard TBD,5 x 390 x 440; rated material TBD,P
+E10,Safety enclosure,Rear guard,1,Clear guard TBD,440 x 5 x 440,P
+E11,Safety enclosure,Roof guard,1,Clear guard TBD,440 x 390 x 5,P
+E12,Safety enclosure,Front access door,1,Clear guard TBD,436 x 5 x 434; 2-3 edge gap,P
+E13,Safety enclosure,Door hinge envelope,2,COTS,24 x 5 x 30,P
+E14,Safety enclosure,Door handle,1,COTS,18 x 5 x 66,P
+E15,Safety enclosure,Door interlock,1,COTS,16 x 16 x 25,P
+E16,Safety enclosure,HMI panel,1,COTS,170 x 8 x 34,P
+E17,Safety enclosure,E-stop,1,COTS,D22 mounting envelope,P
+E18,Safety enclosure,Status lamp,1,COTS,D26 x 10; top Z550,P
+F01,Precision frame,Datum base,1,Invar 36,410 x 340 x 20; 4 x D8.5,P
+F02,Precision frame,Symmetric upright,2,Invar 36,40 x 60 x 310,P
+F03,Precision frame,Coaxial gantry,1,Invar 36,"360 x 90 x 45; D30 through, 2 x D16.2 blind x18",P
+Z01,Coaxial Z axis,Servo linear actuator,1,COTS,70 x 70 x 75; stroke >=80; force spec TBD,P
+Z02,Coaxial Z axis,Actuator output rod,1,Steel/COTS,D20; exposed 105 home / 185 bond,P
+Z03,Coaxial Z axis,Guide shaft,2,Hardened steel,D16 x 174; centers 120,P
+Z04,Coaxial Z axis,Linear bushing,2,COTS,D30 x 20; D16.2 envelope,P
+Z05,Coaxial Z axis,Moving crosshead,1,Steel,164 x 64 x 15; 2 x D16.2 @120,P
+Z06,Coaxial Z axis,Travel limit sensor,2,COTS,12 x 14 x 16; mount TBD,P
+H01,Upper thermal head,Load cell,1,COTS,D42 x 16; 0-100 N,R
+H02,Upper thermal head,Cold plate,1,Al 6061,"48 x 48 x 12; 2 x D5 passages, 4 x D3.4",P
+H03,Upper thermal head,Coolant port,4,COTS,D8 x 9; D5 bore; manifold external,P
+H04,Upper thermal head,Thermal break,1,MACOR,30 x 30 x 15; 4 x D3.4,P
+H05,Upper thermal head,Low-mass heater,1,Cu C110,30 x 30 x 12; 2 x D4.1 @16; TC D1.6 x9,P
+H06,Upper thermal head,Upper cartridge,2,COTS,D4 x 30; 100 W each candidate,P
+H07,Upper thermal head,Upper thermocouple,1,COTS,D1.5 probe envelope,P
+H08,Upper thermal head,Vacuum bond tool,1,Tool steel TBD,24 x 24 x 8; D1.5 vacuum + D2 lateral port,P
+H09,Upper thermal head,Vacuum fitting,1,COTS,D4 x 7; D2 bore,P
+H10,Upper thermal head,Dummy die,1,Si dummy,10 x 10 x 1,P
+S01,Heated XYtheta stage,X translation module,1,COTS,180 x 165 x 20; travel target +/-25,R/P
+S02,Heated XYtheta stage,Y translation module,1,COTS,168 x 154 x 20; travel target +/-25,R/P
+S03,Heated XYtheta stage,Theta rotary module,1,COTS,D126 x 15; target +/-5 deg,R/P
+S04,Heated XYtheta stage,Stage thermal break,1,MACOR,72 x 72 x 12,P
+S05,Heated XYtheta stage,Lower preheater,1,Al 6061,65 x 65 x 14; 2 x D6.1 @36; TC D2 x20,P
+S06,Heated XYtheta stage,Lower cartridge,2,COTS,D6 x 65; 100 W each candidate,P
+S07,Heated XYtheta stage,Lower thermocouple,1,COTS,D1.8 probe,P
+S08,Heated XYtheta stage,Vacuum chuck,1,Al 6061,"68 x 68 x 8; 1.2 x 0.6 grooves, D2 feed",P
+S09,Heated XYtheta stage,Chuck vacuum port,1,COTS,D4 x 7; D2 bore,P
+S10,Heated XYtheta stage,Dummy substrate,1,Dummy substrate,38 x 38 x 2,P
+V01,Vision system,Vision pedestal,1,Steel,18 x 28 x 113,P
+V02,Vision system,Vision support beam,1,Steel,184 x 28 x 12,P
+V03,Vision system,Linear rail,1,Steel/COTS,170 x 20 x 12; travel 105,P
+V04,Vision system,Vision slider,1,COTS,36 x 20 x 10,P
+V05,Vision system,Optical cantilever,1,Steel,36 x 46 x 10,P
+V06,Vision system,Dual optical housing,1,COTS,44 x 38 x 36; two opposed views,P
+V07,Vision system,Optical lens envelope,2,COTS,D18 x 3; working distance TBD,P
+V08,Vision system,Side camera bracket,1,Steel,35 x 32 x 8,P
+V09,Vision system,Side observation camera,1,COTS,35 x 26 x 26; views toward -X,P
+V10,Vision system,Side lens,1,COTS,D16 x 7,P
+V11,Vision system,Park sensor,1,COTS,12 x 12 x 12; park confirmation,P
+C01,Service bay,Power supply,1,COTS,145 x 85 x 48 packaging envelope,P
+C02,Service bay,Motion controller,1,COTS,110 x 85 x 44 packaging envelope,P
+C03,Service bay,Safety relay,1,COTS,65 x 75 x 45 packaging envelope,P
+C04,Service bay,Vacuum unit,1,COTS,100 x 85 x 48 packaging envelope,P
+C05,Service bay,Coolant manifold,1,COTS,100 x 70 x 35 packaging envelope,P
+C06,Service bay,Heater driver,1,COTS,95 x 85 x 45 packaging envelope,P
