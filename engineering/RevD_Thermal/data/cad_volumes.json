@@ -1,0 +1,26 @@
+{
+  "H02": {
+    "volume_mm3": 25327.24267494007,
+    "file": "H02_Cold_plate.step"
+  },
+  "H04": {
+    "volume_mm3": 12955.247833867521,
+    "file": "H04_Thermal_break.step"
+  },
+  "H05": {
+    "volume_mm3": 9950.48193054278,
+    "file": "H05_Low-mass_heater.step"
+  },
+  "H08": {
+    "volume_mm3": 4564.04834314053,
+    "file": "H08_Vacuum_bond_tool.step"
+  },
+  "S05": {
+    "volume_mm3": 55287.961611125575,
+    "file": "S05_Lower_preheater.step"
+  },
+  "S08": {
+    "volume_mm3": 36820.86901382695,
+    "file": "S08_Vacuum_chuck.step"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "motion": {
+    "moving_mass_assumed_kg": 2.5,
+    "crosshead_mass_kg": 1.1873627649625211,
+    "gravity_N": 24.525000000000002,
+    "acceleration_m_s2": 0.5,
+    "friction_assumed_N": 10,
+    "conservative_peak_N": 85.775,
+    "design_thrust_N": 171.55,
+    "candidate_thrust_min_N": 180,
+    "internal_screw_lead_assumed_mm": 2,
+    "screw_efficiency_assumed": 0.9,
+    "motor_torque_at_candidate_thrust_Nm": 0.06366197723675814,
+    "motor_speed_rpm": 600.0,
+    "mechanical_input_power_W": 4.0,
+    "brake_hold_min_N": 49.050000000000004,
+    "nominal_travel_mm": 80,
+    "recommended_actuator_stroke_mm": 90,
+    "guide_crosshead_end_margin_mm": 1,
+    "encoder_counts_assumed_per_rev": 16384,
+    "nominal_motor_increment_um": 0.1220703125,
+    "load_cell_nominal_N": 100,
+    "adc_16bit_nominal_N_per_count": 0.00152587890625,
+    "contact_pressure_MPa_at_1_30_50N": [
+      0.01,
+      0.3,
+      0.5
+    ],
+    "guide": {
+      "diameter_mm": 16,
+      "centres_mm": 120,
+      "unsupported_worst_mm": 155,
+      "second_moment_mm4": 3216.990877275948,
+      "two_guide_deflection_um_per_total_lateral_N": 0.9646372293397327,
+      "slope_urad_per_total_lateral_N": 9.335198993610318,
+      "lateral_force_for_0p19um_N": 0.19696523648589606,
+      "envelope_radial_clearance_um": 99.99999999999964,
+      "axial_buckling_note": "Guides are not primary axial load path."
+    },
+    "vacuum": {
+      "die": {
+        "mass_g": 0.233,
+        "port_diameter_mm": 1.5,
+        "vacuum_force_N": 0.10602875205865553,
+        "vertical_load_N": 0.0027517300000000004,
+        "vertical_safety_factor": 38.531669916254685,
+        "lateral_capacity_N_mu0p3": 0.031808625617596654,
+        "lateral_inertia_N_at_2m_s2": 0.00046600000000000005
+      },
+      "substrate": {
+        "mass_g": 5.776,
+        "port_diameter_mm": 2,
+        "vacuum_force_N": 0.18849555921538758,
+        "vertical_load_N": 0.06821456000000001,
+        "vertical_safety_factor": 2.7632745738649866,
+        "lateral_capacity_N_mu0p3": 0.05654866776461627,
+        "lateral_inertia_N_at_2m_s2": 0.011552
+      }
+    },
+    "axial_thermal_sensitivity_um": {
+      "upper_Cu_12mm_375K": 76.05,
+      "tool_steel_8mm_375K": 36.00000000000001,
+      "lower_Al_22mm_175K": 90.86000000000001
+    }
+  },
+  "optics": {
+    "sensor_pixels": [
+      4096,
+      4096
+    ],
+    "pixel_pitch_um_assumed": 2.74,
+    "magnification_assumed": 1,
+    "object_pixel_um": 2.74,
+    "field_of_view_mm": 11.223040000000001,
+    "fiducial_spacing_mm": 8,
+    "die_corner_radius_um": 7071.067811865476,
+    "NA_assumed": 0.1,
+    "rayleigh_um_at_550nm": 3.355,
+    "cases": {
+      "initial": {
+        "radial_error_px_per_mark_per_camera": 0.05,
+        "relative_mark_um": 0.274,
+        "theta_bound_urad": 68.50000000000001,
+        "theta_edge_um": 0.4843681451127852,
+        "vision_combined_worst_um": 0.7583681451127853
+      },
+      "improved_target": {
+        "radial_error_px_per_mark_per_camera": 0.02,
+        "relative_mark_um": 0.10960000000000002,
+        "theta_bound_urad": 27.400000000000006,
+        "theta_edge_um": 0.19374725804511408,
+        "vision_combined_worst_um": 0.3033472580451141
+      }
+    },
+    "budget_um": {
+      "vision_combined": 0.31,
+      "XY stage radial repeatability": 0.15,
+      "theta stage edge": 0.1,
+      "calibration": 0.15,
+      "thermal drift": 0.1,
+      "guide and Abbe": 0.19
+    },
+    "budget_sum_um": 1.0,
+    "initial_total_um": 1.4483681451127852,
+    "improved_total_um": 0.9933472580451141,
+    "theta_stage_target_urad": 14.14213562373095,
+    "theta_stage_target_deg": 0.0008102846845413954,
+    "frame_only_thermal_0p5K_um": 0.038748318209800306,
+    "frame_only_asymmetry_limit_K_for_0p10um": 1.2903785844474176,
+    "abbe_theta_target_urad_for_0p19um_at_80mm": 2.375
+  },
+  "summary": {
+    "frame_CAD_mass_kg": 45.80636322735182,
+    "mesh_volume_difference_percent_fine": 0.09742358291164877,
+    "coaxial_displacement_change_percent_coarse_to_fine": 1.1576371647223027,
+    "eccentric_tip_change_percent_coarse_to_fine": 2.79458412866056,
+    "coaxial_stress_change_percent_coarse_to_fine": 9.945310030954069,
+    "thermal_drift_reduction_percent_vs_al": 94.92804198227134
+  }
+}

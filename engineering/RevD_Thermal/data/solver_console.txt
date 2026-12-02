@@ -1,0 +1,13 @@
+upper_400_preheat coarse 2956 47.218 0.924
+upper_400_preheat fine 23524 47.203 1.06
+lower_200_preheat coarse 3848 108.816 2.384
+lower_200_preheat fine 27528 108.717 2.794
+upper_300_contact coarse 2956 75.131 1.466
+upper_300_contact fine 23524 75.131 1.609
+lower_150_contact coarse 3848 29.647 3.387
+lower_150_contact fine 27528 29.956 3.895
+upper_400_contact coarse 2956 102.872 1.947
+upper_400_contact fine 23524 102.868 2.134
+lower_200_contact coarse 3848 45.366 4.588
+lower_200_contact fine 27528 45.815 5.257
+{'all_fvm_energy_balance_lt_1mW': True, 'all_fvm_relative_residual_lt_1e-6': True, 'all_target_means_within_1e-6K': True}

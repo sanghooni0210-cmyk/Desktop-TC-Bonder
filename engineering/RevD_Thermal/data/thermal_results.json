@@ -1,0 +1,699 @@
+{
+  "material_properties": {
+    "Cu C110": [
+      8910,
+      385,
+      391
+    ],
+    "Al 6061": [
+      2700,
+      896,
+      167
+    ],
+    "MACOR": [
+      2520,
+      790,
+      1.46
+    ],
+    "Tool steel (assumed)": [
+      7800,
+      460,
+      25
+    ]
+  },
+  "cad_net_volumes": {
+    "H02": {
+      "volume_mm3": 25327.24267494007,
+      "file": "H02_Cold_plate.step",
+      "material": "Al 6061",
+      "mass_g": 68.38355522233819,
+      "capacity_J_K": 61.27166547921502
+    },
+    "H04": {
+      "volume_mm3": 12955.247833867521,
+      "file": "H04_Thermal_break.step",
+      "material": "MACOR",
+      "mass_g": 32.64722454134615,
+      "capacity_J_K": 25.791307387663466
+    },
+    "H05": {
+      "volume_mm3": 9950.48193054278,
+      "file": "H05_Low-mass_heater.step",
+      "material": "Cu C110",
+      "mass_g": 88.65879400113619,
+      "capacity_J_K": 34.13363569043743
+    },
+    "H08": {
+      "volume_mm3": 4564.04834314053,
+      "file": "H08_Vacuum_bond_tool.step",
+      "material": "Tool steel (assumed)",
+      "mass_g": 35.59957707649613,
+      "capacity_J_K": 16.37580545518822
+    },
+    "S05": {
+      "volume_mm3": 55287.961611125575,
+      "file": "S05_Lower_preheater.step",
+      "material": "Al 6061",
+      "mass_g": 149.27749635003906,
+      "capacity_J_K": 133.75263672963501
+    },
+    "S08": {
+      "volume_mm3": 36820.86901382695,
+      "file": "S08_Vacuum_chuck.step",
+      "material": "Al 6061",
+      "mass_g": 99.41634633733277,
+      "capacity_J_K": 89.07704631825017
+    }
+  },
+  "capacity": {
+    "old_gross_C_J_K": 171.5175,
+    "new_gross_C_J_K": 37.047779999999996,
+    "new_net_C_J_K": 34.13363569043743,
+    "old_gross_Q_J": 64319.06250000001,
+    "new_net_Q_J": 12800.113383914037,
+    "old_ideal_s_at_800W": 80.39882812500001,
+    "new_ideal_s_at_200W": 64.00056691957019,
+    "old_ideal_s_at_equal_200W": 321.59531250000003,
+    "top_block_plus_tool_C_J_K": 50.50944114562565,
+    "bottom_block_plus_chuck_C_J_K": 222.82968304788517,
+    "upper_watt_density_W_cm2": 26.525823848649225,
+    "lower_watt_density_W_cm2": 8.16179195343053
+  },
+  "insulation": {
+    "MACOR": {
+      "G_W_K": 0.0840651637219848,
+      "heat_leak_at_400_W": 31.003178933160672,
+      "coldplate_at_400_C": 31.200635786632134,
+      "water_rise_at_0p2Lmin_K": 2.2251085358727756,
+      "required_upper_power_preheat_W": 98.50317893316067,
+      "top_at_200W_equilibrium_C": 786.3967469099779
+    },
+    "Al_same_geometry": {
+      "G_W_K": 9.615672836692783,
+      "heat_leak_at_400_W": 1233.5652809315782,
+      "coldplate_at_400_C": 271.7130561863156,
+      "water_rise_at_0p2Lmin_K": 88.53339336829508,
+      "required_upper_power_preheat_W": 1301.0652809315782,
+      "top_at_200W_equilibrium_C": 82.6450706195919
+    },
+    "bottom_MACOR_G_W_K": 0.5140416666666667
+  },
+  "fvm": [
+    {
+      "block": "upper",
+      "top_target_C": 400,
+      "bottom_target_C": 200,
+      "contact": false,
+      "mesh_mm": [
+        1.5,
+        1.5,
+        1.5
+      ],
+      "cells": 2956,
+      "voxel_volume_mm3": 9976.5,
+      "power_to_hold_mean_W": 47.21830107255775,
+      "min_C": 399.5229679472082,
+      "max_C": 400.4474659421089,
+      "mean_C": 400.0,
+      "range_K": 0.9244979949007188,
+      "workface_range_K": 0.24194277906337902,
+      "workface_mean_C": 400.16343733624433,
+      "heat_flows_W": {
+        "air + radiation": 16.24950886901702,
+        "ceramic path": 30.96879220353907
+      },
+      "energy_imbalance_W": 1.6626700016786344e-12,
+      "relative_residual": 1.0229291322840326e-09,
+      "h_air_plus_radiation_W_m2K": 18.955816228680415,
+      "case": "upper_400_preheat",
+      "grid": "coarse"
+    },
+    {
+      "block": "upper",
+      "top_target_C": 400,
+      "bottom_target_C": 200,
+      "contact": false,
+      "mesh_mm": [
+        0.75,
+        0.75,
+        0.75
+      ],
+      "cells": 23524,
+      "voxel_volume_mm3": 9924.1875,
+      "power_to_hold_mean_W": 47.2027867548236,
+      "min_C": 399.45760663006854,
+      "max_C": 400.5180888505603,
+      "mean_C": 400.0,
+      "range_K": 1.0604822204917355,
+      "workface_range_K": 0.21246691785438543,
+      "workface_mean_C": 400.15284798265293,
+      "heat_flows_W": {
+        "air + radiation": 16.23272964429866,
+        "ceramic path": 30.970057110527613
+      },
+      "energy_imbalance_W": -2.6787461138155777e-12,
+      "relative_residual": 9.356864416831504e-10,
+      "h_air_plus_radiation_W_m2K": 18.955816228680415,
+      "case": "upper_400_preheat",
+      "grid": "fine"
+    },
+    {
+      "block": "lower",
+      "top_target_C": 400,
+      "bottom_target_C": 200,
+      "contact": false,
+      "mesh_mm": [
+        2.5,
+        2.5,
+        2.3333333333333335
+      ],
+      "cells": 3848,
+      "voxel_volume_mm3": 56116.66666666667,
+      "power_to_hold_mean_W": 108.81594712275297,
+      "min_C": 198.8755628079266,
+      "max_C": 201.2599696549379,
+      "mean_C": 200.0,
+      "range_K": 2.3844068470112916,
+      "workface_range_K": 1.323452729734072,
+      "workface_mean_C": 200.33798851032327,
+      "heat_flows_W": {
+        "air + radiation": 19.18553181713303,
+        "ceramic path": 89.63041530563117
+      },
+      "energy_imbalance_W": -1.1226575225009583e-11,
+      "relative_residual": 7.93235609716658e-10,
+      "h_air_plus_radiation_W_m2K": 14.103680688526348,
+      "case": "lower_200_preheat",
+      "grid": "coarse"
+    },
+    {
+      "block": "lower",
+      "top_target_C": 400,
+      "bottom_target_C": 200,
+      "contact": false,
+      "mesh_mm": [
+        1.25,
+        1.25,
+        1.2727272727272727
+      ],
+      "cells": 27528,
+      "voxel_volume_mm3": 54743.181818181816,
+      "power_to_hold_mean_W": 108.71743724774518,
+      "min_C": 198.56968711964097,
+      "max_C": 201.36397330702033,
+      "mean_C": 200.0,
+      "range_K": 2.794286187379356,
+      "workface_range_K": 1.4874753757700034,
+      "workface_mean_C": 200.22787372219386,
+      "heat_flows_W": {
+        "air + radiation": 19.085069402389067,
+        "ceramic path": 89.63236784537673
+      },
+      "energy_imbalance_W": -2.0619950191758107e-11,
+      "relative_residual": 1.0238817555566343e-09,
+      "h_air_plus_radiation_W_m2K": 14.103680688526348,
+      "case": "lower_200_preheat",
+      "grid": "fine"
+    },
+    {
+      "block": "upper",
+      "top_target_C": 300,
+      "bottom_target_C": 150,
+      "contact": true,
+      "mesh_mm": [
+        1.5,
+        1.5,
+        1.5
+      ],
+      "cells": 2956,
+      "voxel_volume_mm3": 9976.5,
+      "power_to_hold_mean_W": 75.13134874300556,
+      "min_C": 299.0842339552088,
+      "max_C": 300.55007100488103,
+      "mean_C": 299.99999999999994,
+      "range_K": 1.4658370496722455,
+      "workface_range_K": 0.7865636062704198,
+      "workface_mean_C": 299.42426625817336,
+      "heat_flows_W": {
+        "air + radiation": 7.613391854743853,
+        "contact equivalent": 44.7825402871715,
+        "ceramic path": 22.73541660109245
+      },
+      "energy_imbalance_W": -2.2453150450019166e-12,
+      "relative_residual": 6.832253265897168e-10,
+      "h_air_plus_radiation_W_m2K": 16.18653203577015,
+      "case": "upper_300_contact",
+      "grid": "coarse"
+    },
+    {
+      "block": "upper",
+      "top_target_C": 300,
+      "bottom_target_C": 150,
+      "contact": true,
+      "mesh_mm": [
+        0.75,
+        0.75,
+        0.75
+      ],
+      "cells": 23524,
+      "voxel_volume_mm3": 9924.1875,
+      "power_to_hold_mean_W": 75.13063909113217,
+      "min_C": 299.04548967419356,
+      "max_C": 300.65446859974986,
+      "mean_C": 300.0,
+      "range_K": 1.6089789255563005,
+      "workface_range_K": 0.8271731445880164,
+      "workface_mean_C": 299.38674846479944,
+      "heat_flows_W": {
+        "air + radiation": 7.602560083238752,
+        "contact equivalent": 44.793649195172726,
+        "ceramic path": 22.734429812721746
+      },
+      "energy_imbalance_W": -1.0516032489249483e-12,
+      "relative_residual": 9.468306222401803e-10,
+      "h_air_plus_radiation_W_m2K": 16.18653203577015,
+      "case": "upper_300_contact",
+      "grid": "fine"
+    },
+    {
+      "block": "lower",
+      "top_target_C": 300,
+      "bottom_target_C": 150,
+      "contact": true,
+      "mesh_mm": [
+        2.5,
+        2.5,
+        2.3333333333333335
+      ],
+      "cells": 3848,
+      "voxel_volume_mm3": 56116.66666666667,
+      "power_to_hold_mean_W": 29.64651221338186,
+      "min_C": 148.5547227978754,
+      "max_C": 151.94127837315864,
+      "mean_C": 149.99999999999997,
+      "range_K": 3.3865555752832392,
+      "workface_range_K": 1.314474480831592,
+      "workface_mean_C": 151.5074912217665,
+      "heat_flows_W": {
+        "air + radiation": 10.211451083666233,
+        "ceramic path": 63.92453787672565,
+        "contact equivalent": -44.48947674701252
+      },
+      "energy_imbalance_W": 2.4940050025179517e-12,
+      "relative_residual": 9.218473369660759e-10,
+      "h_air_plus_radiation_W_m2K": 13.287771475922495,
+      "case": "lower_150_contact",
+      "grid": "coarse"
+    },
+    {
+      "block": "lower",
+      "top_target_C": 300,
+      "bottom_target_C": 150,
+      "contact": true,
+      "mesh_mm": [
+        1.25,
+        1.25,
+        1.2727272727272727
+      ],
+      "cells": 27528,
+      "voxel_volume_mm3": 54743.181818181816,
+      "power_to_hold_mean_W": 29.955573003648826,
+      "min_C": 148.4191941450388,
+      "max_C": 152.31410907271294,
+      "mean_C": 150.0,
+      "range_K": 3.8949149276741366,
+      "workface_range_K": 1.6148532905980346,
+      "workface_mean_C": 151.81343351771957,
+      "heat_flows_W": {
+        "air + radiation": 10.459097433978002,
+        "ceramic path": 63.916335738724534,
+        "contact equivalent": -44.419860169043176
+      },
+      "energy_imbalance_W": -1.0533796057643485e-11,
+      "relative_residual": 9.450161927237013e-10,
+      "h_air_plus_radiation_W_m2K": 13.287771475922495,
+      "case": "lower_150_contact",
+      "grid": "fine"
+    },
+    {
+      "block": "upper",
+      "top_target_C": 400,
+      "bottom_target_C": 200,
+      "contact": true,
+      "mesh_mm": [
+        1.5,
+        1.5,
+        1.5
+      ],
+      "cells": 2956,
+      "voxel_volume_mm3": 9976.5,
+      "power_to_hold_mean_W": 102.87180953099816,
+      "min_C": 398.79424346045306,
+      "max_C": 400.741127252335,
+      "mean_C": 400.0,
+      "range_K": 1.9468837918819304,
+      "workface_range_K": 1.0198256987776517,
+      "workface_mean_C": 399.23964996407676,
+      "heat_flows_W": {
+        "air + radiation": 12.157435391234497,
+        "contact equivalent": 59.71224001797744,
+        "ceramic path": 31.002134121790807
+      },
+      "energy_imbalance_W": -4.590106073010247e-12,
+      "relative_residual": 6.74487241426742e-10,
+      "h_air_plus_radiation_W_m2K": 18.955816228680415,
+      "case": "upper_400_contact",
+      "grid": "coarse"
+    },
+    {
+      "block": "upper",
+      "top_target_C": 400,
+      "bottom_target_C": 200,
+      "contact": true,
+      "mesh_mm": [
+        0.75,
+        0.75,
+        0.75
+      ],
+      "cells": 23524,
+      "voxel_volume_mm3": 9924.1875,
+      "power_to_hold_mean_W": 102.86814059174115,
+      "min_C": 398.7446669437423,
+      "max_C": 400.87819997042845,
+      "mean_C": 400.0,
+      "range_K": 2.133533026686166,
+      "workface_range_K": 1.0660158243940145,
+      "workface_mean_C": 399.19001698485897,
+      "heat_flows_W": {
+        "air + radiation": 12.140120009821768,
+        "contact equivalent": 59.7271701519275,
+        "ceramic path": 31.000850429990635
+      },
+      "energy_imbalance_W": 1.2505552149377763e-12,
+      "relative_residual": 9.281802480156417e-10,
+      "h_air_plus_radiation_W_m2K": 18.955816228680415,
+      "case": "upper_400_contact",
+      "grid": "fine"
+    },
+    {
+      "block": "lower",
+      "top_target_C": 400,
+      "bottom_target_C": 200,
+      "contact": true,
+      "mesh_mm": [
+        2.5,
+        2.5,
+        2.3333333333333335
+      ],
+      "cells": 3848,
+      "voxel_volume_mm3": 56116.66666666667,
+      "power_to_hold_mean_W": 45.365834453983354,
+      "min_C": 198.00808547295475,
+      "max_C": 202.59564047042915,
+      "mean_C": 200.0,
+      "range_K": 4.587554997474399,
+      "workface_range_K": 1.7144717297758234,
+      "workface_mean_C": 202.0387475151913,
+      "heat_flows_W": {
+        "air + radiation": 15.175367048536302,
+        "ceramic path": 89.50115325550186,
+        "contact equivalent": -59.310685850055194
+      },
+      "energy_imbalance_W": 3.836930773104541e-13,
+      "relative_residual": 9.141013676330731e-10,
+      "h_air_plus_radiation_W_m2K": 14.103680688526348,
+      "case": "lower_200_contact",
+      "grid": "coarse"
+    },
+    {
+      "block": "lower",
+      "top_target_C": 400,
+      "bottom_target_C": 200,
+      "contact": true,
+      "mesh_mm": [
+        1.25,
+        1.25,
+        1.2727272727272727
+      ],
+      "cells": 27528,
+      "voxel_volume_mm3": 54743.181818181816,
+      "power_to_hold_mean_W": 45.815284323021416,
+      "min_C": 197.8309253551876,
+      "max_C": 203.08773639539623,
+      "mean_C": 200.0,
+      "range_K": 5.256811040208646,
+      "workface_range_K": 2.106528878683463,
+      "workface_mean_C": 202.4422096968995,
+      "heat_flows_W": {
+        "air + radiation": 15.543986362897272,
+        "ceramic path": 89.49049460451596,
+        "contact equivalent": -59.219196644374755
+      },
+      "energy_imbalance_W": -1.7060131085600005e-11,
+      "relative_residual": 9.42235020194592e-10,
+      "h_air_plus_radiation_W_m2K": 14.103680688526348,
+      "case": "lower_200_contact",
+      "grid": "fine"
+    }
+  ],
+  "hmi_runs": [
+    {
+      "name": "baseline",
+      "top": 300,
+      "bottom": 150,
+      "phase": "COMPLETE",
+      "alarm": null,
+      "time": 349.1000000000109,
+      "metrics": {
+        "maxTop": 300.710305904951,
+        "maxBottom": 150.82871682097522,
+        "maxForce": 30.4048879737546,
+        "maxCold": 31.449552077555918,
+        "energy": 55847.37241996643,
+        "preheat": 147.09999999999593,
+        "alignment": 0.11115378104755054,
+        "dwell": 4.999999999999998,
+        "energyWh": 15.51315900554623
+      }
+    },
+    {
+      "name": "max_setpoints",
+      "top": 400,
+      "bottom": 200,
+      "phase": "COMPLETE",
+      "alarm": null,
+      "time": 526.4000000000511,
+      "metrics": {
+        "maxTop": 400.5306181241724,
+        "maxBottom": 200.62604131842838,
+        "maxForce": 30.4048879737546,
+        "maxCold": 33.79405677615189,
+        "energy": 87308.0835181165,
+        "preheat": 221.89999999999168,
+        "alignment": 0.12057807277959343,
+        "dwell": 4.999999999999998,
+        "energyWh": 24.25224542169903
+      }
+    },
+    {
+      "name": "low_preheat",
+      "top": 300,
+      "bottom": 100,
+      "phase": "ALARM",
+      "alarm": "E109",
+      "time": 300.8999999999999,
+      "metrics": {
+        "maxTop": 300.73051863504963,
+        "maxBottom": 113.27779920290307,
+        "maxForce": 30.4048879737546,
+        "maxCold": 31.45440155362538,
+        "energy": 63039.20007828132,
+        "preheat": 105.99999999999825,
+        "alignment": 0.1190770716125719,
+        "dwell": 0,
+        "energyWh": 17.5108889106337
+      }
+    },
+    {
+      "name": "boundary",
+      "top": 300,
+      "bottom": 125,
+      "phase": "COMPLETE",
+      "alarm": null,
+      "time": 289.4999999999973,
+      "metrics": {
+        "maxTop": 300.710305904951,
+        "maxBottom": 125.93099574659034,
+        "maxForce": 30.4048879737546,
+        "maxCold": 31.408040532072704,
+        "energy": 46307.77250239108,
+        "preheat": 115.29999999999772,
+        "alignment": 0.11580579293250452,
+        "dwell": 4.999999999999998,
+        "energyWh": 12.863270139553078
+      }
+    },
+    {
+      "name": "high_top",
+      "top": 380,
+      "bottom": 150,
+      "phase": "COMPLETE",
+      "alarm": null,
+      "time": 374.7000000000167,
+      "metrics": {
+        "maxTop": 380.5720965862549,
+        "maxBottom": 150.83050341452474,
+        "maxForce": 30.4048879737546,
+        "maxCold": 33.254554951862296,
+        "energy": 61587.60211874298,
+        "preheat": 147.09999999999593,
+        "alignment": 0.11115378104755054,
+        "dwell": 4.999999999999998,
+        "energyWh": 17.107667255206383
+      }
+    }
+  ],
+  "e109": {
+    "alarm_state": {
+      "phase": "ALARM",
+      "time": 297.89999999999924,
+      "top": 300.1768041326775,
+      "bottom": 113.16976218587394,
+      "topW": 0,
+      "bottomW": 0,
+      "cold": 31.44999695198236
+    },
+    "required_lower_W": -18.75,
+    "lower_min_at_300_C": 122.05882352941175,
+    "estimated_passive_equilibrium_C": 122.05882352941175
+  },
+  "checks": {
+    "all_fvm_energy_balance_lt_1mW": true,
+    "all_fvm_relative_residual_lt_1e-6": true,
+    "all_target_means_within_1e-6K": true
+  },
+  "grid_comparison": [
+    {
+      "case": "upper_400_preheat",
+      "power_delta_W": -0.015514317734151462,
+      "range_delta_K": 0.13598422559101664,
+      "workface_range_delta_K": -0.029475861208993592
+    },
+    {
+      "case": "lower_200_preheat",
+      "power_delta_W": -0.0985098750077924,
+      "range_delta_K": 0.4098793403680645,
+      "workface_range_delta_K": 0.16402264603593153
+    },
+    {
+      "case": "upper_300_contact",
+      "power_delta_W": -0.0007096518733931134,
+      "range_delta_K": 0.14314187588405503,
+      "workface_range_delta_K": 0.040609538317596616
+    },
+    {
+      "case": "lower_150_contact",
+      "power_delta_W": 0.3090607902669653,
+      "range_delta_K": 0.5083593523908974,
+      "workface_range_delta_K": 0.3003788097664426
+    },
+    {
+      "case": "upper_400_contact",
+      "power_delta_W": -0.0036689392570110613,
+      "range_delta_K": 0.18664923480423568,
+      "workface_range_delta_K": 0.04619012561636282
+    },
+    {
+      "case": "lower_200_contact",
+      "power_delta_W": 0.4494498690380624,
+      "range_delta_K": 0.6692560427342471,
+      "workface_range_delta_K": 0.39205714890763943
+    }
+  ],
+  "hmi_capacity_sensitivity": [
+    {
+      "name": "original",
+      "topC": 55,
+      "bottomC": 180,
+      "topSet": 300,
+      "bottomSet": 150,
+      "phase": "COMPLETE",
+      "alarm": null,
+      "time": 349.1000000000109,
+      "preheat": 147.09999999999593,
+      "maxTop": 300.710305904951,
+      "maxBottom": 150.82871682097522,
+      "energyWh": 15.51315900554623
+    },
+    {
+      "name": "original",
+      "topC": 55,
+      "bottomC": 180,
+      "topSet": 400,
+      "bottomSet": 200,
+      "phase": "COMPLETE",
+      "alarm": null,
+      "time": 526.4000000000511,
+      "preheat": 221.89999999999168,
+      "maxTop": 400.5306181241724,
+      "maxBottom": 200.62604131842838,
+      "energyWh": 24.25224542169903
+    },
+    {
+      "name": "original",
+      "topC": 55,
+      "bottomC": 180,
+      "topSet": 300,
+      "bottomSet": 100,
+      "phase": "ALARM",
+      "alarm": "E109",
+      "time": 300.8999999999999,
+      "preheat": 105.99999999999825,
+      "maxTop": 300.73051863504963,
+      "maxBottom": 113.27779920290307,
+      "energyWh": 17.5108889106337
+    },
+    {
+      "name": "CAD block + tool/chuck only",
+      "topC": 50.50944114562565,
+      "bottomC": 222.82968304788517,
+      "topSet": 300,
+      "bottomSet": 150,
+      "phase": "COMPLETE",
+      "alarm": null,
+      "time": 403.4000000000232,
+      "preheat": 179.99999999999406,
+      "maxTop": 300.68745584599264,
+      "maxBottom": 150.82973235073877,
+      "energyWh": 17.80124778155208
+    },
+    {
+      "name": "CAD block + tool/chuck only",
+      "topC": 50.50944114562565,
+      "bottomC": 222.82968304788517,
+      "topSet": 400,
+      "bottomSet": 200,
+      "phase": "COMPLETE",
+      "alarm": null,
+      "time": 615.7000000000714,
+      "preheat": 272.79999999999353,
+      "maxTop": 400.50653493992866,
+      "maxBottom": 200.61979586892838,
+      "energyWh": 28.36398894156933
+    },
+    {
+      "name": "CAD block + tool/chuck only",
+      "topC": 50.50944114562565,
+      "bottomC": 222.82968304788517,
+      "topSet": 300,
+      "bottomSet": 100,
+      "phase": "COMPLETE",
+      "alarm": null,
+      "time": 257.5999999999901,
+      "preheat": 104.69999999999833,
+      "maxTop": 300.6851928225553,
+      "maxBottom": 102.3692723947811,
+      "energyWh": 11.608584153089982
+    }
+  ]
+}
