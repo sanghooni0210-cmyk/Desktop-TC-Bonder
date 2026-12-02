@@ -12,7 +12,7 @@ HBM 등 첨단 패키징의 열압착 접합 원리, 정밀 위치 보정, 온�
 - [최종 CAD STEP](hardware/Version_2_RevE/cad/TC_Bonder_RevE_full.step): STEP 지원 CAD에서 열기.
 - [최종 A3 컬러 도면 (15p)](hardware/Version_2_RevE/drawings/TC_Bonder_V2_RevE_Drawing_Pack_A3_Final.pdf)
 - [전체 BOM](hardware/Version_2_RevE/documentation/BOM.csv) / [로더 BOM](hardware/Version_2_RevE/documentation/Loader_BOM.csv)
-- [공정 시연 영상 MP4](simulation/RevD_Game_Demo_v2_Alignment/TC_Bonder_Version2_Game_Simulation_XYTheta.mp4) — 다운로드 후 재생, 한국어 자막·무음. Rev. D 기반 본딩 형상과 개념 로더 시연에 XYθ 상면 모식도를 추가한 영상으로 Rev. E CAD 전체의 재렌더링은 아니다.
+- [최종 통합 공정 시연 영상 MP4 / Final demonstration](simulation/final/TC_Bonder_V2_Final_Demo.mp4) — 다운로드 후 재생 (3분 43초, 한국어 자막·무음). 장비 구조, 자동 로딩, 열압착 공정, XYθ 상면 정렬, 온도·하중 트렌드 및 HMI 사용·품질 분석을 한 영상에 통합하였다. 기존 시각화 자료를 바탕으로 편집한 교육용 시연이며, Rev. E CAD 전체를 새로 렌더링하거나 실제 장비 성능을 검증한 영상은 아니다. 저장소용 영상은 해상도와 재생 시간을 유지하여 재인코딩하였다.
 
 ## 버전 정의 및 설계 비교
 | 항목 | Version 1 (Rev. C) | 중간 Rev. D | Version 2 (Rev. E) |
