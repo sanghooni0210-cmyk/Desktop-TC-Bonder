@@ -1,0 +1,14 @@
+{
+  "tests": [
+    "10 presets populate",
+    "low-temperature inspection schematic",
+    "alarm suppresses inspection",
+    "45 real model evaluations",
+    "selected cell appended to comparisons",
+    "thermal mode E109 and negative required power",
+    "CSV export 54 rows",
+    "45 dwell cases"
+  ],
+  "errors": [],
+  "result": "PASS"
+}
