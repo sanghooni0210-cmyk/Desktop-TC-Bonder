@@ -1,0 +1,69 @@
+{
+  "summary": "16/16 PASS",
+  "tests": [
+    {
+      "name": "low top attribution",
+      "result": "PASS"
+    },
+    {
+      "name": "low force attribution",
+      "result": "PASS"
+    },
+    {
+      "name": "short dwell attribution",
+      "result": "PASS"
+    },
+    {
+      "name": "high force risk",
+      "result": "PASS"
+    },
+    {
+      "name": "high top risk",
+      "result": "PASS"
+    },
+    {
+      "name": "long dwell",
+      "result": "PASS"
+    },
+    {
+      "name": "E109 snapshot and heat balance",
+      "result": "PASS"
+    },
+    {
+      "name": "alarm E101",
+      "result": "PASS"
+    },
+    {
+      "name": "alarm E102",
+      "result": "PASS"
+    },
+    {
+      "name": "alarm E103",
+      "result": "PASS"
+    },
+    {
+      "name": "alarm E104",
+      "result": "PASS"
+    },
+    {
+      "name": "alarm E105",
+      "result": "PASS"
+    },
+    {
+      "name": "alarm E106",
+      "result": "PASS"
+    },
+    {
+      "name": "alarm E107",
+      "result": "PASS"
+    },
+    {
+      "name": "alarm E000",
+      "result": "PASS"
+    },
+    {
+      "name": "manual stop and reset",
+      "result": "PASS"
+    }
+  ]
+}

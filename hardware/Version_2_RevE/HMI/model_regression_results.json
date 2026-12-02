@@ -1,0 +1,136 @@
+{
+  "summary": "13/13 PASS",
+  "scope": "Deterministic numerical model / not physical test",
+  "results": [
+    {
+      "case": "default",
+      "result": "PASS",
+      "phase": "COMPLETE",
+      "metrics": {
+        "maxTop": 300.710305904951,
+        "maxBottom": 150.82871682097522,
+        "maxForce": 30.4048879737546,
+        "maxCold": 31.449552077555918,
+        "energy": 55847.37241996643,
+        "preheat": 147.09999999999593,
+        "alignment": 0.11115378104755054,
+        "dwell": 4.999999999999998
+      },
+      "time": 349.1000000000109
+    },
+    {
+      "case": "max_recipe",
+      "result": "PASS",
+      "phase": "COMPLETE",
+      "metrics": {
+        "maxTop": 400.5306181241724,
+        "maxBottom": 200.6860997986439,
+        "maxForce": 50.674813289591,
+        "maxCold": 33.79406357107487,
+        "energy": 88379.63246153524,
+        "preheat": 221.89999999999168,
+        "alignment": 0.12057807277959343,
+        "dwell": 4.999999999999998
+      },
+      "time": 531.8000000000524
+    },
+    {
+      "case": "min_force",
+      "result": "PASS",
+      "phase": "COMPLETE",
+      "metrics": {
+        "maxTop": 200.88734114297924,
+        "maxBottom": 100.79202233667277,
+        "maxForce": 1.01349626579182,
+        "maxCold": 29.070739221799812,
+        "energy": 30091.7134878642,
+        "preheat": 86.39999999999937,
+        "alignment": 0.7973875665997493,
+        "dwell": 4.999999999999998
+      },
+      "time": 189.6999999999935
+    },
+    {
+      "case": "door",
+      "result": "PASS",
+      "phase": "ALARM",
+      "code": "E101",
+      "time": 10.29999999999998,
+      "z": 0,
+      "vision": 0
+    },
+    {
+      "case": "coolant",
+      "result": "PASS",
+      "phase": "ALARM",
+      "code": "E102",
+      "time": 10.29999999999998,
+      "z": 0,
+      "vision": 0
+    },
+    {
+      "case": "vacuum",
+      "result": "PASS",
+      "phase": "ALARM",
+      "code": "E103",
+      "time": 4.6,
+      "z": 0,
+      "vision": 0
+    },
+    {
+      "case": "vision",
+      "result": "PASS",
+      "phase": "ALARM",
+      "code": "E104",
+      "time": 153.0999999999956,
+      "z": 0,
+      "vision": 105
+    },
+    {
+      "case": "park",
+      "result": "PASS",
+      "phase": "ALARM",
+      "code": "E105",
+      "time": 156.4999999999954,
+      "z": 0,
+      "vision": 62.99999999999997
+    },
+    {
+      "case": "overforce",
+      "result": "PASS",
+      "phase": "ALARM",
+      "code": "E106",
+      "time": 162.49999999999505,
+      "z": 80,
+      "vision": 0
+    },
+    {
+      "case": "overtemp",
+      "result": "PASS",
+      "phase": "ALARM",
+      "code": "E107",
+      "time": 10.29999999999998,
+      "z": 0,
+      "vision": 0
+    },
+    {
+      "case": "estop",
+      "result": "PASS",
+      "phase": "ALARM",
+      "code": "E000",
+      "time": 158.99999999999525,
+      "z": 20,
+      "vision": 0
+    },
+    {
+      "case": "incompatible_thermal_recipe",
+      "result": "PASS",
+      "phase": "ALARM",
+      "code": "E109"
+    },
+    {
+      "case": "invalid_recipe",
+      "result": "PASS"
+    }
+  ]
+}
